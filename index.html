@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Maruli Ricardo Sitanggang - All In One</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Portofolio</div>
+    <div class="menu-controls">
+      <button onclick="toggleTheme()" class="theme-btn">🌙</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link" href="#beranda">Beranda</a></li>
+        <li><a class="nav-link" href="#mengenal">Mengenal Teknologi</a></li>
+        <li><a class="nav-link" href="#buatweb">Cara Membuat Website</a></li>
+        <li><a class="nav-link" href="#kesanpesan">Kesan & Pesan</a></li>
+        <li><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </div>
+  </nav>
+
+  <!-- Beranda -->
+  <section class="section active-section" id="beranda">
+    <div class="container reveal">
+      <h1>Halo, Semua <span>Selamat Datang di Website Saya</span></h1>
+      
+      <img src="maruli.jpg" alt="Foto Maruli" id="foto">
+      <div class="info">
+        <p><strong>Nama:</strong> Maruli Ricardo Sitanggang</p>
+        <p><strong>NIM:</strong> 241401005</p>
+        <p><strong>Kom:</strong> B</p>
+        <p><strong>Hobi:</strong> Membaca, Main Game</p>
+        <p><strong>Motto Hidup:</strong> "Belajar dari kesalahan dan terus maju."</p>
+      </div>
+      <div class="card jadwal">
+        <h2>Jadwal Kuliah</h2>
+        <table class="tabel-jadwal">
+          <tr><th>Hari</th><th>Mata Kuliah</th><th>SKS</th><th>Jam</th></tr>
+          <tr><td>Senin</td><td>Kuliner Tradisional Batak</td><td>2</td><td>10:30–12:10</td></tr>
+          <tr><td>Selasa</td><td>IELTS Preparation</td><td>2</td><td>10:30–12:10</td></tr>
+          <tr><td rowspan="3">Rabu</td><td>Basis Data</td><td>3</td><td>10:30–13:00</td></tr>
+          <tr><td>Wirausaha Digital</td><td>2</td><td>13:50–15:30</td></tr>
+          <tr><td>Etika Profesi</td><td>2</td><td>15:30–17:10</td></tr>
+          <tr><td rowspan="3">Kamis</td><td>Struktur Data</td><td>3</td><td>08:00–10:30</td></tr>
+          <tr><td>Pemrograman Web</td><td>3</td><td>10:30–13:00</td></tr>
+          <tr><td>Kecerdasan Buatan</td><td>3</td><td>13:00–15:30</td></tr>
+          <tr><td>Jumat</td><td>Lab Basis Data</td><td>2</td><td>08:50–10:30</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mengenal Teknologi -->
+  <section class="section mengenal" id="mengenal">
+    <div class="container mengenal">
+      <h2>Mengenal HTML, CSS, JavaScript & Tailwind CSS</h2>
+      <p class="intro-text">
+        Empat teknologi utama yang digunakan dalam pembuatan website modern.
+        HTML membentuk struktur, CSS mempercantik tampilan, Tailwind mempercepat desain,
+        dan JavaScript membuat website menjadi interaktif.
+      </p>
+      <div class="tech-grid">
+        <div class="card">
+          <h3>HTML</h3>
+          <p>HTML (HyperText Markup Language) adalah dasar setiap halaman web. Ia membangun struktur seperti teks, gambar, tabel, dan tautan agar dapat ditampilkan di browser.</p>
+          <code>&lt;h1&gt;Halo Dunia&lt;/h1&gt;<br>&lt;p&gt;Selamat datang di web saya.&lt;/p&gt;</code>
+        </div>
+        <div class="card">
+          <h3>CSS</h3>
+          <p>CSS (Cascading Style Sheets) mempercantik tampilan halaman. Dengan CSS, kamu bisa memberi warna, mengatur ukuran, jarak, dan membuat animasi agar web terlihat menarik.</p>
+          <code>p { <br>&nbsp;&nbsp;color: blue;<br>&nbsp;&nbsp;font-size: 18px;<br>}</code>
+    </div>
+        <div class="card">
+          <h3>JavaScript</h3>
+          <p>JavaScript menambahkan interaktivitas pada web. Dengan JavaScript, kamu bisa membuat tombol yang bisa diklik, formulir yang divalidasi, dan konten yang dinamis.</p>
+          <code>document.getElementById
+            ("myBtn").onclick = function() {<br>&nbsp;&nbsp;alert("Tombol diklik!");<br>};</code>
+        </div>
+        <div class="card">
+          <h3>Tailwind CSS</h3>
+          <p>Tailwind CSS adalah framework CSS yang memudahkan pembuatan desain responsif dan konsisten. Dengan kelas utilitasnya, kamu bisa dengan cepat mengatur tampilan tanpa menulis banyak kode CSS.</p>
+          <code>&lt;div class="bg-blue-500 text-white p-4 rounded"&gt;Halo Tailwind!&lt;/div&gt;</code>
+        </div>
+      </div>
+  </section>
+
+  <section id="buatweb">
+    <h1>Tata Cara Pembuatan Website Sederhana</h1>
+    <div class="container2">
+      <div class="card2 html">
+        <div class="card-header">
+          <h2>1. Menentukan Tujuan dan Konsep Website</h2>
+        </div>
+        <p>Langkah pertama adalah menentukan untuk apa website akan dibuat.<br>Tujuan ini akan membantu kamu menentukan isi, tampilan, dan fitur yang akan digunakan.</p>
+      </div>
+      <div class="card2 html">
+        <div class="card-header">
+          <h2>2. Menyiapkan Struktur Folder dan File</h2>
+        </div>
+        <p>Sebelum menulis kode, buat folder khusus untuk proyek websitemu.<br>Struktur ini membantu agar file mudah diatur dan tidak bercampur.</p>
+      </div>
+      <div class="card2 html">
+        <div class="card-header">
+          <h2>3. Membuat Kerangka Halaman (HTML)</h2>
+        </div>
+        <p>Gunakan HTML (Hypertext Markup Language) untuk membuat struktur halaman web.<br>HTML berfungsi sebagai kerangka atau struktur utama dari sebuah website.</p>
+      </div>
+      <div class="card2 html">
+        <div class="card-header">
+          <h2>4. Mendesain Tampilan dengan CSS</h2>
+        </div>
+        <p>Gunakan CSS (Cascading Style Sheets) untuk mempercantik tampilan halaman web.<br>CSS berfungsi untuk mengatur warna, tata letak, font, dan gaya visual lainnya.</p>
+      </div>
+      <div class="card2 html">
+        <div class="card-header">
+          <h2>5. Menambahkan Interaktivitas dengan JavaScript</h2>
+        </div>
+        <p>Gunakan JavaScript jika ingin menambahkan fitur interaktif, seperti tombol yang bisa diklik, animasi, atau validasi form.<br>JavaScript adalah otak dari website — membuat halaman bisa “hidup” dan merespons pengguna.</p>
+      </div>
+      <div class="card2 html">
+        <div class="card-header">
+          <h2>6. Menguji Website di Browser</h2>
+        </div>
+        <p>Setelah semua file dibuat, buka file "index.html" di browser (Google Chrome, Firefox, Edge, dll).<br>Lalu periksa agar semuanya berfungsi dengan baik (tampilan sesuai, dan semua tombol berfungsi dengan baik).</p>
+      </div>
+      <div class="card2 html">
+        <div class="card-header">
+          <h2>7. Menyimpan dan Mengunggah ke Internet</h2>
+        </div>
+        <p>Jika website sudah siap, kamu bisa mengunggahnya secara online agar bisa diakses orang lain.<br>Beberapa layanan gratis yang bisa digunakan adalah Vercel, Netlify, ataupun Github Pages.<br>Cukup buat akun, lalu upload file web-mu, dan kamu akan mendapatkan alamat websitemu.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kesan & Pesan -->
+  <section class="section kesanpesan" id="kesanpesan">
+    <div class="container reveal">
+      <h2>Kesan & Pesan Belajar Pemrograman Web</h2>
+      <div class="card kesan-card">
+        <p><strong>Kesan:</strong> Belajar pemrograman web sangat menyenangkan dan penuh tantangan. Saya belajar bagaimana menggabungkan logika dan kreativitas untuk menciptakan halaman yang hidup dan interaktif.</p>
+      </div>
+      <div class="card pesan-card">
+        <p><strong>Pesan:</strong> Teruslah berlatih, bereksperimen, dan jangan takut mencoba hal baru. Setiap baris kode adalah langkah kecil menuju karya besar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section class="section kontak" id="kontak">
+    <div class="container reveal">
+      <h2>Kontak Saya</h2>
+      <p>Hubungi saya melalui salah satu cara di bawah ini:</p>
+      <div class="card-grid">
+        <a class="card kontak-card email" href="mailto:maruliricardo1@gmail.com" target="_blank">
+          <div class="icon"><i class="fas fa-envelope"></i></div>
+          <h3>Email</h3>
+          <p>maruliricardo1@gmail.com</p>
+        </a>
+        <a class="card kontak-card wa" href="https://wa.me/6285272666853" target="_blank">
+          <div class="icon"><i class="fab fa-whatsapp"></i></div>
+          <h3>WhatsApp</h3>
+          <p>+62 852 7266 6853</p>
+        </a>
+        <a class="card kontak-card ig" href="https://www.instagram.com/marulirstg" target="_blank">
+          <div class="icon"><i class="fab fa-instagram"></i></div>
+          <h3>Instagram</h3>
+          <p>@marulirstg</p>
+        </a>
+        <a class="card kontak-card yt" href="https://youtu.be/71a2zeC71gk?si=uvXxnZdMLp-pR3MZ" target="_blank">
+          <div class="icon"><i class="fab fa-youtube"></i></div>
+          <h3>YouTube</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Maruli Ricardo Sitanggang | Universitas Sumatera Utara</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
